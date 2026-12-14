@@ -33065,7 +33065,7 @@ async function updateStatusComment(overridden, workflowStatus, workflowUrl) {
     let commentBody = "";
     let lines = [];
     if (statusComment) {
-        [commentBody, _] = statusComment.body.split(uniqueIdentifier);
+        commentBody = statusComment.body.split(uniqueIdentifier)[0];
         lines = commentBody.trim().split(/\n+/);
     } else {
         lines = [commentHeader, commentIntro];
