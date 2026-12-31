@@ -11,7 +11,7 @@
   "devDependencies": {
     "@rollup/plugin-commonjs": "^29.1.2",
     "@rollup/plugin-node-resolve": "^16.1.0",
-    "rollup": "^4.70.0"
+    "rollup": "^5.2.1"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
